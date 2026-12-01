@@ -1,5 +1,5 @@
 // PARADISIO - Game Engine
-const canvas = document.getElementById('edenville');
+const canvas = document.getElementById('paradisio-canvas');
 const ctx = canvas.getContext('2d');
 
 // --- CONFIG ---
